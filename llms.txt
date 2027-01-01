@@ -19,16 +19,16 @@ This curated discovery index grants no model-training or third-party material ri
 - [爱奥尼亚调式 · 乐理与和声](https://theo.midicn.com/aeolian/): 自然小调的调式名称，与大调及其他调式按主音和音级区别
 - [演奏法记号 · 乐理与和声](https://theo.midicn.com/articulation/): 它决定音与音"怎么连接"——与"多响"是两个维度
 - [人工音阶 · 乐理与和声](https://theo.midicn.com/artificial-scale/): 不是从传统长出来的，而是按某个想法造出来的
+- [第十一集：节拍、速度与律动，音乐为什么让人想动 · 乐理与和声](https://theo.midicn.com/audio-guides/ep-11-pulse-tempo-groove/): 拍号、BPM、切分与摇摆：三个练习听懂节奏感。
+- [第十二集：音高、音阶与大小调，明亮和忧郁从哪来 · 乐理与和声](https://theo.midicn.com/audio-guides/ep-12-pitch-scale-key/): 音高、全音半音与大小调色彩：不背谱也能听懂。
+- [第十三集：和弦进行，为什么有些走向听起来就是顺 · 乐理与和声](https://theo.midicn.com/audio-guides/ep-13-chord-progressions/): 三和弦、级数、常见进行与终止式：听懂和声走向。
+- [第十四集：曲式，主歌、副歌和桥段到底在干什么 · 乐理与和声](https://theo.midicn.com/audio-guides/ep-14-musical-form/): 主歌、预副歌、副歌与桥段：结构如何管理注意力。
+- [第二十集：从模仿到创作，30 天练习法 · 乐理与和声](https://theo.midicn.com/audio-guides/ep-20-from-imitation-to-creation/): 听辨、模仿、改写、完成：把四个阶段放进 30 天。
 - [增音程与减音程 · 乐理与和声](https://theo.midicn.com/augmented-diminished/): 纯音程与大小音程再宽一个半音或窄一个半音的结果
 - [增三和弦 · 乐理与和声](https://theo.midicn.com/augmented-triad/): 两个大三度叠起来——对称、无归属，自然音阶里根本不出现
 - [二段体 · 乐理与和声](https://theo.midicn.com/binary-form/): AB 两段——巴洛克舞曲的基本形态，也是奏鸣曲式的前身
 - [蓝调音阶 · 乐理与和声](https://theo.midicn.com/blues-scale/): 小调五声加一个降五度——一个音把它从柔变冲
 - [旋律的呼吸与句读 · 乐理与和声](https://theo.midicn.com/breath-phrasing/): 旋律有呼吸——这是它区别于音阶跑动的关键
-- [终止式 · 乐理与和声](https://theo.midicn.com/cadence/): 在乐句边界判断和声收束，区分正格、变格、半终止与阻碍终止
-- [卡农曲式 · 乐理与和声](https://theo.midicn.com/canon-form/): 把卡农写法组织成整曲——结构由"追随规则的变化"构成
-- [卡农 · 乐理与和声](https://theo.midicn.com/canon/): 一条旋律被另一声部严格追随到底——模仿用到极致
-- [固定旋律 · 乐理与和声](https://theo.midicn.com/cantus-firmus/): 一条给定的旋律当骨架，其他声部围着它长出来
-- [中国五声调式 · 乐理与和声](https://theo.midicn.com/chinese-pentatonic/): 宫商角徵羽——同一批五声，五个音都能当主音
 
 ## English
 
